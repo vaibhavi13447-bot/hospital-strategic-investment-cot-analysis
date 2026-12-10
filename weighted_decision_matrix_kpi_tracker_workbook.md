@@ -1,0 +1,20 @@
+Section,Item / Criterion,Weight,Option A: ICU Expansion (Raw 1-5),Option A: Weighted Score,Option B: AI Patient Mgmt System (Raw 1-5),Option B: Weighted Score,Option C: Advanced Diagnostic Centre (Raw 1-5),Option C: Weighted Score,Strategic Rationale & Evidence Notes
+WEIGHTED DECISION MATRIX,Financial Feasibility,0.30,2.0,0.60,5.0,1.50,2.5,0.75,Option B requires lowest CAPEX under limited resources; Options A & C carry heavy CAPEX and fixed payroll/AMC burdens.
+WEIGHTED DECISION MATRIX,Patient Impact & Clinical Quality,0.30,3.5,1.05,4.5,1.35,3.5,1.05,Option B improves wait times and access across all 400 beds' feeder clinics; Options A & C serve narrower patient subsets.
+WEIGHTED DECISION MATRIX,Operational Readiness,0.20,2.5,0.50,4.0,0.80,3.0,0.60,Option B uses existing floor space; Option A is constrained by critical care nursing/intensivist shortages.
+WEIGHTED DECISION MATRIX,Ease of Implementation (Low Complexity),0.20,2.0,0.40,4.0,0.80,2.0,0.40,Option B deploys in 3-6 months via HIS integration; Options A & C require civil works, shielding, and regulatory approvals.
+WEIGHTED DECISION MATRIX,TOTAL WEIGHTED SCORE & RANK,1.00,-,2.55 (Rank 3),-,4.45 (Rank 1),-,2.80 (Rank 2),Option B is recommended for Phase 1 execution; Options A & C deferred pending baseline utilization audit.
+,,,,,,,,,,
+PRE-DECISION DATA AUDIT,Financial Data Needed,-,-,-,Exact CAPEX ceiling; vendor quotes (5-yr TCO); hurdle rate,-,Do not invent costs; collect audited quotes before contract signature.
+PRE-DECISION DATA AUDIT,Option A (ICU) Data Needed,-,-,Current ICU occupancy %; monthly external transfers due to bed shortage; ICU nurse staffing pipeline,-,-,-,-,Required to validate whether ICU bottleneck is physical beds or clinical staffing.
+PRE-DECISION DATA AUDIT,Option B (AI System) Data Needed,-,-,-,Daily OPD footfall; current avg wait time; no-show %; HIS API compatibility,-,-,-,Establishes baseline throughput leakage and integration readiness.
+PRE-DECISION DATA AUDIT,Option C (Diagnostics) Data Needed,-,-,-,-,-,Monthly outsourced MRI/CT volume; existing scanner utilization %; space/AERB feasibility,-,Determines whether internal referral volume justifies high imaging CAPEX.
+,,,,,,,,,,
+IMPLEMENTATION ROADMAP,Phase 1: Audit & Vendor RFP (Months 1-2),-,-,-,Collect baseline OPD metrics; verify HIS APIs; evaluate 3 AI vendors on DPDP/HIPAA privacy,-,-,-,Governance gate before capital commitment.
+IMPLEMENTATION ROADMAP,Phase 2: Integration & Pilot (Months 3-4),-,-,-,Integrate with HIS/billing; pilot AI scheduling & smart queues in top 3 high-volume OPDs,-,-,-,Controlled rollout to test workflow fit and minimize clinician disruption.
+IMPLEMENTATION ROADMAP,Phase 3: Hospital-Wide Rollout (Months 5-6),-,-,-,Train front-desk/nursing staff; deploy WhatsApp/kiosk booking across all specialties,-,-,-,Full operational scale across the 400-bed multispecialty ecosystem.
+IMPLEMENTATION ROADMAP,Phase 4: ROI Audit & Year 2 CAPEX Review (Months 7-12),-,-,-,Measure cash-flow lift and throughput gains; re-evaluate Option C or Option A for Year 2,-,-,-,Uses Option B efficiency gains to self-fund future clinical expansion.
+,,,,,,,,,,
+BOARD KPI FRAMEWORK,Financial KPIs,-,-,-,Incremental OPD-to-IPD conversion revenue; Cost per scheduled appointment; Payback period,-,-,-,Tracks net financial return without relying on unverified projections.
+BOARD KPI FRAMEWORK,Operational KPIs,-,-,-,Appointment no-show rate (%); Doctor slot utilization rate (%); Registration turnaround time (mins),-,-,-,Measures elimination of front-office and scheduling bottlenecks.
+BOARD KPI FRAMEWORK,Patient & Clinical KPIs,-,-,-,Avg OPD wait time (check-in to doctor); Patient NPS/CSAT; Urgent triage-to-consult time,-,-,-,Ensures operational efficiency translates into higher patient satisfaction and safer triage.
